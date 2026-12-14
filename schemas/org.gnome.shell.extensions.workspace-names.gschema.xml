@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<schemalist>
+  <schema id="org.gnome.shell.extensions.workspace-names"
+          path="/org/gnome/shell/extensions/workspace-names/">
+    <key name="rename-workspace" type="as">
+      <default><![CDATA[['<Super>F2']]]></default>
+      <summary>Rename the current workspace</summary>
+      <description>Opens the top-bar workspace name for editing.</description>
+    </key>
+  </schema>
+</schemalist>

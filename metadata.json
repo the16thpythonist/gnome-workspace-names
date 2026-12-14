@@ -1,0 +1,9 @@
+{
+  "uuid": "workspace-names@the16thpythonist.github.io",
+  "name": "Workspace Names",
+  "description": "Give your workspaces names and rename them live. The current name sits next to the workspace dots in the top bar (click it or press Super+F2 to rename), under the dots in the workspace-switch popup, and on the workspaces in the overview. Names are stored in GNOME's own workspace-names setting.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.workspace-names",
+  "url": "https://github.com/the16thpythonist/gnome-workspace-names",
+  "version": 1
+}

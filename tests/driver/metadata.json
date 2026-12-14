@@ -1,0 +1,7 @@
+{
+  "uuid": "workspace-names-test@the16thpythonist.github.io",
+  "name": "Workspace Names test driver",
+  "description": "Drives Workspace Names inside a headless test shell. Not for normal use.",
+  "shell-version": ["50"],
+  "version": 1
+}

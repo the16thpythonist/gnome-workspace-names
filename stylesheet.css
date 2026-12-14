@@ -1,0 +1,71 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+
+/* Top bar */
+#panel .panel-button.wsn-indicator {
+    -natural-hpadding: 10px;
+    -minimum-hpadding: 6px;
+}
+
+.wsn-label {
+    font-weight: bold;
+}
+
+.wsn-entry {
+    min-width: 10em;
+    min-height: 0;
+    padding: 1px 10px;
+    margin: 0;
+    border-radius: 999px;
+    border: none;
+    box-shadow: none;
+    font-weight: bold;
+    selection-background-color: #e95420;
+    selected-color: #ffffff;
+}
+
+.wsn-entry StLabel.hint-text {
+    color: rgba(127, 127, 127, 0.9);
+}
+
+/* Workspace-switch popup */
+.wsn-switcher {
+    border-radius: 26px;
+    spacing: 2px;
+}
+
+.wsn-dots {
+    spacing: 12px;
+}
+
+.wsn-switcher-label {
+    color: white;
+    font-weight: bold;
+    padding: 0 8px 2px;
+}
+
+/* Overview */
+.wsn-overview-title {
+    color: white;
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-top: 10px;
+    padding: 3px 14px;
+    border-radius: 999px;
+    background-color: rgba(0, 0, 0, 0.38);
+}
+
+.wsn-overview-title.wsn-unnamed {
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: normal;
+    background-color: rgba(0, 0, 0, 0.22);
+}
+
+.wsn-thumb-label {
+    color: white;
+    font-weight: bold;
+    font-size: 0.68em;
+    margin: 0 0 3px 3px;
+    padding: 0 4px;
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0.45);
+}
